@@ -68,11 +68,11 @@ jobs:
       - uses: sbt/setup-sbt@v1
 
       - name: Build fat jar
-        run: sbt ';set every assembly / assemblyJarName := "app.jar"; clean; assembly'
+        run: sbt ';set every assembly / assemblyJarName := "balatro.jar"; clean; assembly'
 
       - name: Upload JAR
         uses: actions/upload-artifact@v5.0.0
         with:
           name: app-jar
-          path: "**/target/scala-*/app.jar"
+          path: target/out/jvm/scala-*/balatro/balatro.jar
           if-no-files-found: error
