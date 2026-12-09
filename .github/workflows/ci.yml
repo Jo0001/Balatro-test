@@ -77,3 +77,9 @@ jobs:
           path: target/out/jvm/scala-*/balatro/balatro.jar
           archive: false
           if-no-files-found: error
+      - name: Upload JAR as zip
+        uses: actions/upload-artifact@v7.0.0
+        with:
+          name: balatro.zip
+          path: target/out/jvm/scala-*/balatro/balatro.jar
+          if-no-files-found: error
