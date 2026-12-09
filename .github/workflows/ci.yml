@@ -75,4 +75,5 @@ jobs:
         with:
           name: app-jar
           path: target/out/jvm/scala-*/balatro/balatro.jar
+          archive: false
           if-no-files-found: error
