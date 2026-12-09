@@ -68,7 +68,7 @@ jobs:
       - uses: sbt/setup-sbt@v1
 
       - name: Build fat jar
-        run: sbt "set assembly / test := {}" clean assembly
+        run: sbt "set assembly / test := {}" "clean; assembly"
 
       - name: Upload JAR
         uses: actions/upload-artifact@v5.0.0
